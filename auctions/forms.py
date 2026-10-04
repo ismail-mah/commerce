@@ -7,7 +7,7 @@ class CategoryForm(forms.ModelForm):
         model = Category
         fields = ['name']
         widgets = {
-            'name': forms.TextInput(attrs={'class': 'form-control'}),
+            'name': forms.TextInput(attrs={'class': 'form-control', 'autofocus': 'autofocus'}),
         }
 
 class ListingForm(forms.ModelForm):
@@ -23,7 +23,7 @@ class ListingForm(forms.ModelForm):
         ]
 
         widgets = {
-            'title': forms.TextInput(attrs={'class': 'form-control'}),
+            'title': forms.TextInput(attrs={'class': 'form-control', 'autofocus': 'autofocus'}),
             'description': forms.Textarea(attrs={'class': 'form-control'}),
             'price': forms.NumberInput(attrs={'class': 'form-control'}),
             'image_url': forms.URLInput(attrs={'class': 'form-control'}),
@@ -38,7 +38,8 @@ class CommentForm(forms.ModelForm):
             'comment_text': forms.Textarea(attrs={
                 'class': 'form-control', 
                 'rows': 3,
-                'placeholder': 'Write a comment...'
+                'placeholder': 'Write a comment...',
+                'autoFocus': 'autofocus'
             }),
         }
         labels = {

@@ -2,6 +2,8 @@
 
 An eBay-style auction web app built with Django and Bootstrap. This is the CS50W Project 2.
 
+**🌐 Live Demo:** [View Application](https://commerce3.pythonanywhere.com/)
+
 ## Features
 
 - Register, log in, and log out

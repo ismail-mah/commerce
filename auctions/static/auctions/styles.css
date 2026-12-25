@@ -57,12 +57,12 @@ main {
 }
 
 .navbar .navbar-nav .nav-link {
-  color: #cbd5e1 !important;
+  color: var(--text-light) !important;
   transition: color 0.15s ease;
 }
 
 .navbar .navbar-nav .nav-link:hover {
-  color: #ffffff !important;
+  color: #cbd5e1 !important;
 }
 
 .navbar .navbar-nav .nav-link.active {

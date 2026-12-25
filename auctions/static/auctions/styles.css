@@ -57,17 +57,21 @@ main {
 }
 
 .navbar .navbar-nav .nav-link {
-  color: var(--text-light) !important;
+  color:  #f1f5f9 !important;
+  font-weight: 500;
+  position: relative;
   transition: color 0.15s ease;
 }
 
 .navbar .navbar-nav .nav-link:hover {
-  color: #cbd5e1 !important;
+  color: #ffffff !important;
+  text-shadow: 0 0 8px rgba(56, 189, 248, 0.7); 
 }
 
 .navbar .navbar-nav .nav-link.active {
   color: #38bdf8 !important;
   font-weight: 600;
+  text-shadow: 0 0 10px rgba(56, 189, 248, 0.8);
 }
 
 .login-container {
